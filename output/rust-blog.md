@@ -1,8 +1,9 @@
 # Rust Blog
 
-> Last updated: 2026-11-20T19:58:42+00:00
+> Last updated: 2026-11-23T14:24:09+00:00
 
 ---
+
 
 
 ## Enabling the parallel frontend on nightly
