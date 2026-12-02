@@ -1,8 +1,22 @@
 # Rust Blog
 
-> Last updated: 2026-11-23T14:24:09+00:00
+> Last updated: 2026-11-30T11:05:00+00:00
 
 ---
+
+## Announcing Rust 1.100.1
+
+- **Link:** https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/
+- **Published:** 2026-11-27
+- **Updated:** 2026-11-27
+- **Author:** The Rust Release Team
+
+## Summary
+
+*Summarization disabled.*
+
+---
+
 
 
 
